@@ -63,7 +63,3 @@ while True:
 Thus, the python program for creating File Transfer using TCP Sockets Links was 
 successfully created and executed.
 
-
-## RESULT
-Thus, the python program for creating File Transfer using TCP Sockets Links was 
-successfully created and executed.
